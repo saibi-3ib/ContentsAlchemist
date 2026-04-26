@@ -21,3 +21,6 @@ logs/worker_run.log
 *.bak
 cookies.txt
 flask_session/
+
+# Claude Code Stop hook snapshots (transient, not for git)
+docs/ai_contexts/.last_stop_*.diff
